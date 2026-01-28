@@ -1,0 +1,190 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Felix Lix Store | Jasa Desain & Cetak</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+    <style>
+        :root {
+            --primary-green: #00ff41; /* Hijau Neon */
+            --dark-bg: #0a0f0a;
+            --card-bg: #141e14;
+            --text-gray: #b0b0b0;
+            --accent-green: #008f11;
+        }
+
+        * { margin: 0; padding: 0; box-sizing: border-box; font-family: 'Orbitron', sans-serif, Arial; }
+        
+        body { background-color: var(--dark-bg); color: white; line-height: 1.6; }
+
+        /* Header & Logo */
+        header {
+            background: linear-gradient(180deg, #1a2e1a 0%, var(--dark-bg) 100%);
+            padding: 40px 20px;
+            text-align: center;
+            border-bottom: 2px solid var(--primary-green);
+        }
+
+        .logo-text {
+            font-size: 2.5rem;
+            letter-spacing: 5px;
+            color: var(--primary-green);
+            text-shadow: 0 0 10px var(--primary-green);
+            text-transform: uppercase;
+        }
+
+        .sub-logo { font-size: 1rem; color: var(--text-gray); margin-top: 10px; }
+
+        /* Container Utama */
+        .container { max-width: 1000px; margin: auto; padding: 20px; }
+
+        /* Section Harga */
+        .pricing-section {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+            gap: 20px;
+            margin-top: 40px;
+        }
+
+        .card {
+            background: var(--card-bg);
+            border: 1px solid var(--accent-green);
+            border-radius: 10px;
+            padding: 20px;
+            transition: 0.3s;
+        }
+
+        .card:hover { box-shadow: 0 0 15px var(--primary-green); transform: translateY(-5px); }
+
+        .card h2 {
+            color: var(--primary-green);
+            border-bottom: 2px solid var(--accent-green);
+            padding-bottom: 10px;
+            margin-bottom: 15px;
+            text-transform: uppercase;
+        }
+
+        .price-list { list-style: none; }
+        .price-list li {
+            display: flex;
+            justify-content: space-between;
+            padding: 8px 0;
+            border-bottom: 1px solid #222;
+        }
+
+        /* Khusus Bendera (Scrollable karena panjang) */
+        .scroll-box {
+            max-height: 300px;
+            overflow-y: auto;
+            padding-right: 10px;
+        }
+
+        /* Tombol Pesan */
+        .btn-order {
+            display: block;
+            width: 100%;
+            background: var(--primary-green);
+            color: black;
+            text-align: center;
+            padding: 15px;
+            border-radius: 5px;
+            text-decoration: none;
+            font-weight: bold;
+            margin-top: 30px;
+            font-size: 1.2rem;
+            transition: 0.3s;
+        }
+
+        .btn-order:hover { background: white; box-shadow: 0 0 20px white; }
+
+        /* Payment & Contact */
+        .footer-info {
+            margin-top: 50px;
+            text-align: center;
+            background: #111;
+            padding: 30px;
+            border-radius: 10px;
+        }
+
+        .social-links a { color: var(--primary-green); font-size: 1.5rem; margin: 0 15px; text-decoration: none; }
+
+        /* Responsive */
+        @media (max-width: 600px) {
+            .logo-text { font-size: 1.8rem; }
+        }
+    </style>
+</head>
+<body>
+
+    <header>
+        <div class="logo-text">FELIX LIX STORE</div>
+        <div class="sub-logo">Jasa Pembuatan Setiker, Banner, Bendera & Desain</div>
+        <p style="margin-top: 15px; font-style: italic;">"Kualitas premium, harga terjangkau"</p>
+    </header>
+
+    <div class="container">
+        
+        <div class="pricing-section">
+            <div class="card">
+                <h2><i class="fas fa-sticky-note"></i> Setiker</h2>
+                <ul class="price-list">
+                    <li><span>Biasa</span> <span>Rp 11.000</span></li>
+                    <li><span>Anti Air</span> <span>Rp 20.000</span></li>
+                    <li><span>Hologram</span> <span>Rp 25.000</span></li>
+                </ul>
+                <h2 style="margin-top: 20px;"><i class="fas fa-cut"></i> Cutting</h2>
+                <ul class="price-list">
+                    <li><span>Sesuai Gambar</span> <span>Rp 7.000</span></li>
+                    <li><span>Kotak</span> <span>Rp 5.000</span></li>
+                </ul>
+            </div>
+
+            <div class="card">
+                <h2><i class="fas fa-image"></i> Banner</h2>
+                <ul class="price-list">
+                    <li><span>70 × 30</span> <span>Rp 25.000</span></li>
+                    <li><span>100 × 150</span> <span>Rp 60.000</span></li>
+                    <li><span>200 × 100</span> <span>Rp 70.000</span></li>
+                </ul>
+                <p style="margin-top: 15px; font-size: 0.9rem; color: var(--text-gray);">*Menerima custom ukuran lainnya.</p>
+            </div>
+
+            <div class="card" style="grid-column: span 1;">
+                <h2><i class="fas fa-flag"></i> Bendera</h2>
+                <div class="scroll-box">
+                    <ul class="price-list">
+                        <li><span>60×90</span> <span>Rp 68.000</span></li>
+                        <li><span>120×80</span> <span>Rp 73.000</span></li>
+                        <li><span>150×100</span> <span>Rp 80.000</span></li>
+                        <li><span>200×100</span> <span>Rp 90.000</span></li>
+                        <li><span>200×120</span> <span>Rp 98.000</span></li>
+                        <li><span>200×300</span> <span>Rp 170.000</span></li>
+                        <li><span>500×1000</span> <span>Rp 1.250.000</span></li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+
+        <a href="https://wa.me/6288983649997?text=Halo%20Felix%20Lix%20Store,%20saya%20ingin%20order..." class="btn-order">
+            <i class="fab fa-whatsapp"></i> ORDER SEKARANG VIA WHATSAPP
+        </a>
+
+        <div class="footer-info">
+            <h3>Informasi Pembayaran</h3>
+            <p>DANA / SHOPEEPAY: <strong>088983649997</strong></p>
+            <p>BNI: <strong>1868883151</strong> (A/n Felix Nur Zahid)</p>
+            
+            <div class="social-links" style="margin-top: 20px;">
+                <a href="https://instagram.com/felix_nz01"><i class="fab fa-instagram"></i> @felix_nz01</a>
+                <a href="https://instagram.com/felixlix_store"><i class="fab fa-instagram"></i> @felixlix_store</a>
+            </div>
+        </div>
+    </div>
+
+    <footer style="text-align: center; padding: 20px; color: #555; font-size: 0.8rem;">
+        &copy; 2024 Felix Lix Store. All Rights Reserved.
+    </footer>
+
+</body>
+</html>
